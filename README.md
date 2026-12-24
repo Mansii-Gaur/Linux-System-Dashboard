@@ -131,6 +131,7 @@ Troubleshooting these issues helped me understand how cloud deployment works in 
 ## Live Demo
 
 https://linux-system-dashboard.duckdns.org
+valid till November, 2026(as I made this with AWS free trial which ends in November)
 
 ---
 
